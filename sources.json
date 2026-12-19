@@ -1,23 +1,23 @@
 {
   "latest": {
-    "version": "1.53.0",
-    "tag": "v1.53.0",
+    "version": "1.54.0",
+    "tag": "v1.54.0",
     "platforms": {
       "aarch64-darwin": {
-        "url": "https://github.com/jdx/fnox/releases/download/v1.53.0/fnox-aarch64-apple-darwin.tar.gz",
-        "sha256": "06mhwj7pjmghfxv77kg4vb07zmw41sk3v9jxn819sbq2gl0z79l4"
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-apple-darwin.tar.gz",
+        "sha256": "07ajn59qwc5d5cbbi7yf8rghg35hjzl8685cih7byhg4cxl385bc"
       },
       "aarch64-linux": {
-        "url": "https://github.com/jdx/fnox/releases/download/v1.53.0/fnox-aarch64-unknown-linux-gnu.tar.gz",
-        "sha256": "0ikz03xg29ixfxfdqgz5irsdpdjgl96hb8r5syws0ahkzmkmir5p"
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "1ck6iq2slk21sqixq5vp2gr4gsa6lz377m6prrypba4ja1ipy43g"
       },
       "x86_64-darwin": {
-        "url": "https://github.com/jdx/fnox/releases/download/v1.53.0/fnox-x86_64-apple-darwin.tar.gz",
-        "sha256": "1b140n6hmdsfmzwdnkvi907v19rfrlv0y2f5bxrzva59h3jmaf0m"
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-apple-darwin.tar.gz",
+        "sha256": "00xrhyacvxxgpwh9dwn2m9cibdizwr62iqayk2s9blbc2rbyxz1v"
       },
       "x86_64-linux": {
-        "url": "https://github.com/jdx/fnox/releases/download/v1.53.0/fnox-x86_64-unknown-linux-gnu.tar.gz",
-        "sha256": "1mpgv25ry5imdfqaxj1garmq4iz0sgjgmyzlvglqm4cr796czzfm"
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "1kpr6f6wqwi8w7375dd52fdmhqrq4bz42dpmxyjyc5iv6y7s2c6f"
       }
     }
   },
@@ -516,6 +516,28 @@
       "x86_64-linux": {
         "url": "https://github.com/jdx/fnox/releases/download/v1.53.0/fnox-x86_64-unknown-linux-gnu.tar.gz",
         "sha256": "1mpgv25ry5imdfqaxj1garmq4iz0sgjgmyzlvglqm4cr796czzfm"
+      }
+    }
+  },
+  "1.54.0": {
+    "version": "1.54.0",
+    "tag": "v1.54.0",
+    "platforms": {
+      "aarch64-darwin": {
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-apple-darwin.tar.gz",
+        "sha256": "07ajn59qwc5d5cbbi7yf8rghg35hjzl8685cih7byhg4cxl385bc"
+      },
+      "aarch64-linux": {
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-unknown-linux-gnu.tar.gz",
+        "sha256": "1ck6iq2slk21sqixq5vp2gr4gsa6lz377m6prrypba4ja1ipy43g"
+      },
+      "x86_64-darwin": {
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-apple-darwin.tar.gz",
+        "sha256": "00xrhyacvxxgpwh9dwn2m9cibdizwr62iqayk2s9blbc2rbyxz1v"
+      },
+      "x86_64-linux": {
+        "url": "https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-unknown-linux-gnu.tar.gz",
+        "sha256": "1kpr6f6wqwi8w7375dd52fdmhqrq4bz42dpmxyjyc5iv6y7s2c6f"
       }
     }
   }
